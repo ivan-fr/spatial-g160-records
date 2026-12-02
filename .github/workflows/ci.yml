@@ -36,6 +36,7 @@ jobs:
           import SpatialG160
           #print axioms SpatialG160.se3_fixing_base_is_id
           #print axioms SpatialG160.g160_has_144_real_embeddings
+          #print axioms SpatialG160.g160_has_144_minimally_rigid_embeddings
           #print axioms SpatialG160.fan_g160_asymptotic_lower_bound
           #print axioms SpatialG160.asymptotic_growth_rate_record
           EOF
