@@ -1,0 +1,41 @@
+name: Verify Spatial G160 (Lean 4 + 280-digit mpmath)
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify-python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install mpmath
+      - run: python3 scripts/verify_250digits.py
+
+  verify-lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Fetch Mathlib cache & build SpatialG160
+        working-directory: lean
+        run: |
+          lake exe cache get
+          lake build
+      - name: Audit axioms and forbidden tokens
+        working-directory: lean
+        run: |
+          ! grep -rnE "\bsorry\b|\badmit\b|\baxiom\b|native_decide" SpatialG160*
+          lake env lean --stdin <<'EOF'
+          import SpatialG160
+          #print axioms SpatialG160.se3_fixing_base_is_id
+          #print axioms SpatialG160.g160_has_144_real_embeddings
+          #print axioms SpatialG160.fan_g160_asymptotic_lower_bound
+          #print axioms SpatialG160.asymptotic_growth_rate_record
+          EOF
