@@ -1,5 +1,6 @@
 # Spatial $G_{160}$: 144 Minimally Rigid Real Embeddings in $\mathbb{R}^3$ and Asymptotic Lower Bound $\Omega(2.70192^{|V|})$
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24747112.svg)](https://doi.org/10.5281/zenodo.24747112)
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-blue)](lean/SpatialG160.lean)
 [![Paper PDF](https://img.shields.io/badge/Paper-PDF-red)](paper/spatial_g160_144.pdf)
 
