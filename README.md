@@ -2,7 +2,10 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24747112.svg)](https://doi.org/10.5281/zenodo.24747112)
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-blue)](lean/SpatialG160.lean)
-[![Paper PDF](https://img.shields.io/badge/Paper-PDF-red)](paper/spatial_g160_144.pdf)
+[![Unified Paper PDF](https://img.shields.io/badge/Unified_Paper-PDF-red)](https://github.com/ivan-fr/spatial-g1664-records/blob/main/paper/spatial_3d_lower_bounds.pdf)
+[![Standalone G160 PDF](https://img.shields.io/badge/G160_Note-PDF-lightgrey)](paper/spatial_g160_144.pdf)
+
+> **Unified Paper & Sequel:** This repository contains **Stage 1** ($G_{160}$, 8 vertices, $144/160 \implies \Omega(2.70192^{|V|})$). Its direct sequel **Stage 2** ($G_{1664}$, 10 vertices, $780/1664 \implies \Omega(2.70299^{|V|})$) is in [`spatial-g1664-records`](https://github.com/ivan-fr/spatial-g1664-records), which also hosts the **unified paper** covering both results and both Lean 4.36.0 proofs: [`spatial_3d_lower_bounds.pdf`](https://github.com/ivan-fr/spatial-g1664-records/blob/main/paper/spatial_3d_lower_bounds.pdf).
 
 An exact small-integer edge-length witness ($\max L = 717$, exact Heron base triangle) for the maximal 8-vertex minimally rigid spatial graph $G_{160}$ in $\mathbb{R}^3$ achieving **144** pairwise distinct, **Lean-certified minimally infinitesimally rigid** real embeddings modulo $SE(3)$ (**72** modulo $O(3)$, **90.0%** of the complex bound $c_3(G_{160}) = 160$), beating the 2018–2023 record of **132** by Bartzos, Emiris, Legerský, and Tsigaridas (*ISSAC 2018*; *J. Symbolic Comput.* 2021; Bartzos PhD thesis 2023).
 
