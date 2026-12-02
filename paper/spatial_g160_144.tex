@@ -58,7 +58,7 @@ Understanding the extremal growth of
 \[
   R_d(n) := \max \{ r_d(G) : G \text{ minimally rigid in } \RR^d,\ |V(G)| = n \}
 \]
-is a central problem in distance geometry and algebraic rigidity theory \cite{BorceaStreinu2004,EmirisMoroz2013,Capco2018,JacksonOwen2019,BELT2018,BELT2021,Bartzos2023}. For $d = 3$ and $|V| = 8$ vertices, the unique maximal complex count among all minimally rigid spatial graphs is $c_3(G_{160}) = 160$, achieved by the graph $G_{160}$ (whose automorphism group is the dihedral group $D_4$ of order $8$) \cite{EmirisMoroz2013,BELT2021}. In their landmark work \cite{BELT2018,BELT2021} (summarized as the standing record in \cite{Bartzos2023}), Bartzos, Emiris, Legerský, and Tsigaridas constructed a real edge-length realization of $G_{160}$ achieving $132$ real embeddings modulo $\SE(3)$ ($66$ modulo $O(3)$), establishing $r_3(G_{160}) \ge 132$ and, by fan-gluing copies of $G_{160}$ along a shared triangle, the asymptotic lower bound
+is a central problem in distance geometry and algebraic rigidity theory \cite{BorceaStreinu2004,EmirisMoroz2011,Capco2018,JacksonOwen2019,BELT2018,GKT2020,BELT2021,Bartzos2022}. For $d = 3$ and $|V| = 8$ vertices, the unique maximal complex count among all minimally rigid spatial graphs is $c_3(G_{160}) = 160$, achieved by the graph $G_{160}$ (whose automorphism group is the dihedral group $D_4$ of order $8$) \cite{BELT2018,GKT2020,BELT2021}. In their landmark work \cite{BELT2018,BELT2021} (summarized as the standing record in \cite{Bartzos2022}), Bartzos, Emiris, Legerský, and Tsigaridas constructed a real edge-length realization of $G_{160}$ achieving $132$ real embeddings modulo $\SE(3)$ ($66$ modulo $O(3)$), establishing $r_3(G_{160}) \ge 132$ and, by fan-gluing copies of $G_{160}$ along a shared triangle, the asymptotic lower bound
 \[
   R_3(n) = \Omega\!\left(132^{n/5}\right) = \Omega\!\left(2.655320^n\right).
 \]
@@ -78,7 +78,7 @@ For every integer $k \ge 1$, gluing $k$ copies of $G_{160}$ along their shared b
 \[
   R_3(n) = \Omega\!\left(144^{n/5}\right) = \Omega\!\left(2.701920^n\right),
 \]
-strictly improving the previous record $\Omega(132^{n/5}) = \Omega(2.655320^n)$ of \cite{BELT2018,BELT2021,Bartzos2023}.
+strictly improving the previous record $\Omega(132^{n/5}) = \Omega(2.655320^n)$ of \cite{BELT2018,BELT2021,Bartzos2022}.
 \end{corollary}
 
 \section{The Graph $G_{160}$, Heron Integer Witness, and Algebraic Reduction}
@@ -213,27 +213,27 @@ Furthermore, as formally proved in \texttt{fan\_g160\_\allowbreak asymptotic\_lo
 \paragraph{Can $r_3(G_{160})$ reach 160?}
 Our witness attains $72/80$ real $O(3)$-orbits ($144/160$ modulo $\SE(3)$), leaving $4$ complex conjugate pairs in the Cayley--Menger system. Across more than $4.5 \times 10^6$ multi-basin randomized sweeps and constrained Dietmaier-type imaginary-part minimization \cite{Dietmaier1998}, $144/160$ stood as a sharp barrier: along the boundary of the real-embedding safety cone around our witness, decreasing the imaginary parts of the four remaining complex pairs consistently opposed maintaining Euclidean embeddability of the 72 existing real orbits. Whether $r_3(G_{160}) = 160$ is realizable by a different basin in $\RR_{>0}^{18}$, or whether a topological/semi-algebraic obstruction strictly forces $r_3(G_{160}) < 160$, remains open (as originally asked in \cite{BELT2021}).
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{10}
 
 \bibitem{AsimowRoth1978}
 L.~Asimow and B.~Roth,
 \emph{The rigidity of graphs},
 Transactions of the American Mathematical Society \textbf{245} (1978), 279--289.
 
-\bibitem{Bartzos2023}
+\bibitem{Bartzos2022}
 E.~Bartzos,
 \emph{Bounds on the maximal number of graph embeddings},
-Ph.D.\ Thesis, National and Kapodistrian University of Athens / HAL, 2023.
+Ph.D.\ thesis, National and Kapodistrian University of Athens, 2022, HAL \texttt{tel-04307206}.
 
 \bibitem{BELT2018}
 E.~Bartzos, I.~Z.~Emiris, J.~Legerský, and E.~Tsigaridas,
 \emph{On the maximal number of real embeddings of spatial minimally rigid graphs},
-Proc.\ ISSAC 2018, ACM, pp.~55--62, 2018.
+Proc.\ ISSAC 2018, ACM, pp.~55--62, DOI: \texttt{10.1145/3208976.3208994}, arXiv:1802.05860.
 
 \bibitem{BELT2021}
 E.~Bartzos, I.~Z.~Emiris, J.~Legerský, and E.~Tsigaridas,
 \emph{On the maximal number of real embeddings of minimally rigid graphs in $\RR^2$, $\RR^3$ and $S^2$},
-Journal of Symbolic Computation \textbf{102} (2021), 189--208. arXiv:1811.12800.
+Journal of Symbolic Computation \textbf{102} (2021), 189--208, DOI: \texttt{10.1016/j.jsc.2019.10.015}, arXiv:1811.12800.
 
 \bibitem{BorceaStreinu2004}
 C.~Borcea and I.~Streinu,
@@ -243,22 +243,27 @@ Discrete \& Computational Geometry \textbf{31} (2004), 287--303.
 \bibitem{Capco2018}
 J.~Capco, M.~Gallet, G.~Grasegger, C.~Koutschan, N.~Lubbes, and J.~Schicho,
 \emph{The number of realizations of a Laman graph},
-SIAM Journal on Applied Algebra and Geometry \textbf{2} (2018), no.~1, 94--125.
+SIAM Journal on Applied Algebra and Geometry \textbf{2} (2018), no.~1, 94--125, DOI: \texttt{10.1137/17M1118312}.
 
 \bibitem{Dietmaier1998}
 P.~Dietmaier,
 \emph{The Stewart--Gough platform of general geometry can have 40 real postures},
-in Advances in Robot Kinematics: Analysis and Control, Kluwer, 1998, pp.~7--16.
+in \emph{Advances in Robot Kinematics: Analysis and Control}, Kluwer, 1998, pp.~7--16.
 
-\bibitem{EmirisMoroz2013}
+\bibitem{EmirisMoroz2011}
 I.~Z.~Emiris and G.~Moroz,
 \emph{The assembly modes of rigid 11-bar linkages},
-Proc.\ IFToMM Workshop on Computational Kinematics, 2013.
+Proc.\ IFToMM World Congress 2011 (Guanajuato, Mexico, June 2011), arXiv:1010.6214.
+
+\bibitem{GKT2020}
+G.~Grasegger, C.~Koutschan, and E.~Tsigaridas,
+\emph{Lower bounds on the number of realizations of rigid graphs},
+Experimental Mathematics \textbf{29} (2020), no.~2, 125--136, arXiv:1710.08237.
 
 \bibitem{JacksonOwen2019}
 B.~Jackson and J.~C.~Owen,
 \emph{Equivalent realisations of a rigid graph},
-Discrete Applied Mathematics \textbf{256} (2019), 42--58.
+Discrete Applied Mathematics \textbf{256} (2019), 42--58, DOI: \texttt{10.1016/j.dam.2017.12.009}.
 
 \end{thebibliography}
 
